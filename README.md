@@ -8,6 +8,8 @@ Técnicas de visão computacional com aprendizado de máquina e aprendizado prof
 - Auto Encoders
 - Redes Siamesas
 - Deep Dream e NST
+- Aprendizado por Métrica
+- Detecção de objetos.
 - Estimação de profundidade
 - Estimação de corpo e pose
 - Classificação com Pytorch e Keras
